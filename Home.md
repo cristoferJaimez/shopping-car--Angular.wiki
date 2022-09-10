@@ -1,1 +1,2 @@
-Welcome to the shopping-car--Angular wiki!
+Documentación desarrollo carrito de compras.
+Dev: Cristofer Jaimez.
