@@ -3,7 +3,7 @@ Paleta de Colores:
 
 ![paleta](https://lh3.googleusercontent.com/OPGxJjHNcdCxmlPGlw7ppRq2kG6MyYygizPvuTEBXSA2E1oNhfhGTRT97xzOEKt0Wcew5uyDbHdUl86csp821v8d7cHggwhkJD6dAQ_v_TnPE8NQbnzhJyQHl0B5b4LvCO5LheiS0LWDUwrPGU83hTkTKQ-3z4E7UIcPnuCZHtsd_KLwJL1j9KGcB1eEi37SfWaB9ZtCAdo5mSafkb66sZm2QVdZHPou9DkfOkofvbKb65NHkQ8xRUjg-9nn6pdRt4VuJpvQjEcT-nPlKKT3QuDtci6XCUgb0Fju82VQq8g1_Gz7-DGrvnq-6ekZFDuwvqClu3UsVWPWh2FcUq1GR84P3AbQ-cKyEobvynKFpTSdO2qHuKGv1HwHRQ7FrQYVNONHrBhXg3aEAmUjYnWVg7CZOnhON-JnNtixGO84VPPb94lbxmN5thJITN7XmV3JkqVLjLcxQh9QEE4iKK1ULQvpF98KYqMmf50NH69IQ9kOslLCOwNPNCslmCo87Uilv98aU0nIys7adKNEj95VyDC6ckvX2nm3OaHxSnnOlAGi7h0KEIbsnCrVu-ibD1di08JV0ZmwwBxhnDus2mHjEPMBJM7A423eCbwQEIwTmwLA3ipbdITRbZGQYhqTmTeF0vgN3_BH_DFKrdWLCoL_N6HDKs9NVtsFMmzAPk9ctPQ2u7fUs1FNrtyWqtxaV289Ceh_Nmoon8F7ETesEST4DkCAcix982gEc3WrdTG2JMoPU7JTWCPrbtBIKqewwwb3nTQPd0KSCWDNAqsjmfj5uuEywyIsHn9F=w853-h386-no?authuser=2)
 
-Iconos de:  FontAwesome
+Iconos de: [https://www.flaticon.com](https://www.flaticon.com)
 
 
 --------------------------------------------------------------------------
