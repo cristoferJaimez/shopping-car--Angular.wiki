@@ -1,3 +1,4 @@
-## Base de Datos
+# Base de Datos
 
-#ERR
+## ERR
+Modelo de entidad relación.
