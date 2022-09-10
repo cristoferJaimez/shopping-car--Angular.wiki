@@ -1,3 +1,11 @@
+## Descripción
+Colores previstos: Blanco, tonalidad de gris,.
+
+Iconos de:  FontAwesome
+
+
+--------------------------------------------------------------------------
+
 ## Vista Index
 
 ![index - view](https://lh3.googleusercontent.com/xxCGsjhRbYP9G2NX20HoME_rBVxDCPZ1FABg4lTodLSgcUf7gdYDlxH87YB6qy5LjqY71tVH1RX0h9zLYnjToISYGaqbIFUkrBosTZyed21IcEj8IfWg1hF0gW70az4phopZCFTljivV51Quv1UzviiwELsHi6KRykDMolTm-upDZMTCvcHyaxxUdfGHIrhN5HJnEfqZgiWWyFVb8Uo_gtiBML04fTjRR2-VzZBqG41SK8lCQefKUvrapFomF8G0lQ6v04WvmXtEcgMJ4NQKoOuJPCR431sBJsajqXLWFSkoxPSZVHWZmMbO4Cy5suEk714uMq8-oAU57NnL43kkn-xLaEFZ6zQKSEXX6rzjzA3szKQQj9Yf94VfrPeP10WO3xjyKirMoy8Vh1D49ALxbsHk0ONGoRe0DdSxlouQRBnF0-jEJ13reUcdM-vDKhyW2UoXHIPfSwnGhOgWY_Qw_y3BSSxfbtrCfdgJ-cKRt96DPjWU7TLOVuohRauJu_i6t0c0L7QeA7xTBYlPC6UkOOhhjFepuJlegqVYwRGSAJoiuahM8xtMeQFUqrHbxrp637ztmrd3C_PISkMaBmIzgvwiPWkcsxXmkCZtHDgkGO8qnsxdSu934lDsGA4RRJI-d5ydwyHU63OvxZ0cetgsCPaLHhpPCdLz01IbBzuh05ZKEoAf_XkN67GLnUO8ZAuYTKI3eS5Rh3GuJsuhE0CgF2HI86aaENJMFXJQ3ChYsbdTfZ8DmZsCIb9rGaNBvPWc0j4Nlkj7TMmzGKHwM5kvWhh-4TmTOWonwLZr_nJjFbvAkpbh78kdp07-pcTQQ-HGK2BMr7N592MswnCfVGUamA_J0F25XJYzijgZZRgLwlFYe9pAQDLKJe_JdWOQPnJsaiSgFOScPMd477kbkpqOd2HlyeUxL6DYyAUPkJOTZ0KYRgbYz7qQze_G6gYcRFvCT-2TB7x9Alg=w524-h386-no?authuser=2)
