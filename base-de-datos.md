@@ -2,6 +2,7 @@
 
 Herramientas:
 * MySQL Workbench
+* XAMP
 
 ## ERR
 Modelo de entidad relación.
