@@ -1,3 +1,7 @@
+> Funcionalidad
+
+[ejeplo de funcionalidad](https://i.imgur.com/Ldf9xaI.mp4)
+
 Documentación desarrollo carrito de compras.
 
 Tematica: video juegos.
