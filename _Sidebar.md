@@ -9,3 +9,4 @@
 [Funcionalidades - BackEnd]()
 * [Conexion a Base de Datos](https://github.com/cristoferJaimez/shopping-car--Angular/wiki/BackEnd---Funcionalidades)
 * [Funcionalidad listar Productos](https://github.com/cristoferJaimez/shopping-car--Angular/wiki/Listar-Productos)
+* [Listar productos en carrito](https://github.com/cristoferJaimez/shopping-car--Angular/wiki/Lista-de-Carrito-de-Compras)
